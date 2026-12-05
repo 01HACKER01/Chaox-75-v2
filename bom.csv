@@ -1,0 +1,46 @@
+Section,Item,Qty,Specification,Estimated price (USD),Alibaba search link
+KEYBOARD,Mechanical key switches,82.0,MX-compatible switches,$12–30 total,https://www.alibaba.com/trade/search?SearchText=Mechanical%20key%20switches%20MX-compatible%20switches
+KEYBOARD,Keycaps,82.0,75% layout-compatible keycap set,$15–35,https://www.alibaba.com/trade/search?SearchText=Keycaps%2075%25%20layout-compatible%20keycap%20set
+KEYBOARD,Hot-swap sockets,82.0,Kailh MX hot-swap sockets,$8–18 total,https://www.alibaba.com/trade/search?SearchText=Hot-swap%20sockets%20Kailh%20MX%20hot-swap%20sockets
+KEYBOARD,Key diodes,82.0,SOD-123 switching diodes; verify schematic part/value,$2–5 total,https://www.alibaba.com/trade/search?SearchText=Key%20diodes%20SOD-123%20switching%20diodes%3B%20verify%20schematic%20part/value
+KEYBOARD,RGB LEDs,82.0,SK6812MINI-E,$5–15 total,https://www.alibaba.com/trade/search?SearchText=RGB%20LEDs%20SK6812MINI-E
+KEYBOARD,Wireless MCU,1.0,"Nordic nRF52840, AQFN-73 package",$4–10,https://www.alibaba.com/trade/search?SearchText=Wireless%20MCU%20Nordic%20nRF52840%2C%20AQFN-73%20package
+KEYBOARD,USB-C receptacle,1.0,HRO TYPE-C-31-M-12 USB 2.0,$0.20–1.50,https://www.alibaba.com/trade/search?SearchText=USB-C%20receptacle%20HRO%20TYPE-C-31-M-12%20USB%202.0
+KEYBOARD,USB ESD protection,1.0,"USBLC6-2SC6, SOT-23-6",$0.15–0.80,https://www.alibaba.com/trade/search?SearchText=USB%20ESD%20protection%20USBLC6-2SC6%2C%20SOT-23-6
+KEYBOARD,3.3 V regulator,1.0,"AP2112K-3.3, SOT-23-5",$0.10–0.50,https://www.alibaba.com/trade/search?SearchText=3.3%20V%20regulator%20AP2112K-3.3%2C%20SOT-23-5
+KEYBOARD,Li-ion charger IC,1.0,"MCP73831-2-OT, SOT-23-5",$0.20–1.00,https://www.alibaba.com/trade/search?SearchText=Li-ion%20charger%20IC%20MCP73831-2-OT%2C%20SOT-23-5
+KEYBOARD,P-channel MOSFETs,2.0,"AO3401A, SOT-23",$0.10–0.60 total,https://www.alibaba.com/trade/search?SearchText=P-channel%20MOSFETs%20AO3401A%2C%20SOT-23
+KEYBOARD,Crystal,1.0,"32 MHz crystal, 3225 4-pad",$0.20–1.00,https://www.alibaba.com/trade/search?SearchText=Crystal%2032%20MHz%20crystal%2C%203225%204-pad
+KEYBOARD,RF antenna,1.0,2.4 GHz PCB/chip antenna compatible with layout,$0.20–2.00,https://www.alibaba.com/trade/search?SearchText=RF%20antenna%202.4%20GHz%20PCB/chip%20antenna%20compatible%20with%20layout
+KEYBOARD,Inductors,3.0,"3.9 nH, 10 µH, 15 nH; 0603",$0.10–1.00 total,https://www.alibaba.com/trade/search?SearchText=Inductors%203.9%20nH%2C%2010%20%C2%B5H%2C%2015%20nH%3B%200603
+KEYBOARD,Capacitors,13.0,"0603 MLCC values per PCB: 0.8 pF ×1, 100 nF ×7, 10 µF ×1, 12 pF ×2, 1 µF ×1, 4.7 µF ×1",$0.50–3.00 total,https://www.alibaba.com/trade/search?SearchText=Capacitors%200603%20MLCC%20values%20per%20PCB%3A%200.8%20pF%2C%20100%20nF%2C%2010%20%C2%B5F%2C%2012%20pF%2C%2015%20nH%20is%20inductor%2C%201%20%C2%B5F%2C%204.7%20%C2%B5F
+KEYBOARD,Resistors,9.0,"0603 values: 1 MΩ ×2, 100 kΩ ×2, 10 kΩ ×1, 4.7 kΩ ×2, 5.1 kΩ ×2",$0.20–1.00 total,https://www.alibaba.com/trade/search?SearchText=Resistors%200603%20values%3A%201%20M%CE%A9%20%C3%972%2C%20100%20k%CE%A9%20%C3%972%2C%2010%20k%CE%A9%20%C3%971%2C%204.7%20k%CE%A9%20%C3%972%2C%205.1%20k%CE%A9%20%C3%972
+KEYBOARD,Schottky diode,1.0,"1N5819W, SOD-123",$0.05–0.30,https://www.alibaba.com/trade/search?SearchText=Schottky%20diode%201N5819W%2C%20SOD-123
+KEYBOARD,Rotary encoder,1.0,EC11E vertical with push switch,$0.50–2.00,https://www.alibaba.com/trade/search?SearchText=Rotary%20encoder%20EC11E%20vertical%20with%20push%20switch
+KEYBOARD,Tactile switch,1.0,CK PTS636Sx25SMTRLFS or footprint-compatible,$0.10–0.60,https://www.alibaba.com/trade/search?SearchText=Tactile%20switch%20CK%20PTS636Sx25SMTRLFS%20or%20footprint-compatible
+KEYBOARD,Slide switch,1.0,CK OS102011MS2Q or footprint-compatible SPDT,$0.10–0.60,https://www.alibaba.com/trade/search?SearchText=Slide%20switch%20CK%20OS102011MS2Q%20or%20footprint-compatible%20SPDT
+KEYBOARD,Battery,1.0,3.7 V single-cell LiPo with protection; capacity/size TBD,$5–15,https://www.alibaba.com/trade/search?SearchText=Battery%203.7%20V%20single-cell%20LiPo%20with%20protection%3B%20capacity/size%20TBD
+KEYBOARD,Battery connector,1.0,2-pin connector matching J2 footprint,$0.10–0.80,https://www.alibaba.com/trade/search?SearchText=Battery%20connector%202-pin%20connector%20matching%20J2%20footprint
+KEYBOARD,Stabilizer set,1.0,MX-compatible stabilizers for your exact 75% key layout,$5–15,https://www.alibaba.com/trade/search?SearchText=Stabilizer%20set%20MX-compatible%20stabilizers%20for%20your%20exact%2075%25%20key%20layout
+KEYBOARD,Enclosure,1.0,Custom upper case + bottom plate; 3D print or CNC,$10–20,https://www.alibaba.com/trade/search?SearchText=Enclosure%20Custom%20upper%20case%20%2B%20bottom%20plate%3B%203D%20print%20or%20CNC
+KEYBOARD,Fasteners,1.0,M3 screws/inserts compatible with case,$2–6,https://www.alibaba.com/trade/search?SearchText=Fasteners%20M3%20screws/inserts%20compatible%20with%20case
+KEYBOARD,PCB fabrication,1.0,Custom keyboard PCB from KiCad Gerbers,$10–20,https://www.alibaba.com/trade/search?SearchText=PCB%20fabrication%20Custom%20keyboard%20PCB%20from%20KiCad%20Gerbers
+KEYBOARD,PCB assembly supplies,1.0,"Solder paste, stencil or soldering supplies",$5–20,https://www.alibaba.com/trade/search?SearchText=PCB%20assembly%20supplies%20Solder%20paste%2C%20stencil%20or%20soldering%20supplies
+KEYBOARD,ESTIMATED KEYBOARD TOTAL,,Total of keyboard rows above,$85.80–$225.70,
+DONGLE,Wireless MCU,1.0,"Nordic nRF52840, AQFN-73 package",$4–10,https://www.alibaba.com/trade/search?SearchText=Wireless%20MCU%20Nordic%20nRF52840%2C%20AQFN-73%20package
+DONGLE,USB-A connector,1.0,CNCTech 1001-011-01101 horizontal USB-A,$0.50–2.00,https://www.alibaba.com/trade/search?SearchText=USB-A%20connector%20CNCTech%201001-011-01101%20horizontal%20USB-A
+DONGLE,USB ESD protection,1.0,"USBLC6-2SC6, SOT-23-6",$0.15–0.80,https://www.alibaba.com/trade/search?SearchText=USB%20ESD%20protection%20USBLC6-2SC6%2C%20SOT-23-6
+DONGLE,3.3 V regulator,1.0,"XC6206PxxxMR, SOT-23-3; confirm output variant",$0.05–0.40,https://www.alibaba.com/trade/search?SearchText=3.3%20V%20regulator%20XC6206PxxxMR%2C%20SOT-23-3%3B%20confirm%20output%20variant
+DONGLE,Crystal,1.0,3225 4-pad crystal; verify exact frequency in schematic,$0.20–1.00,https://www.alibaba.com/trade/search?SearchText=Crystal%203225%204-pad%20crystal%3B%20verify%20exact%20frequency%20in%20schematic
+DONGLE,RF antenna,1.0,2.4 GHz antenna compatible with PCB layout,$0.20–2.00,https://www.alibaba.com/trade/search?SearchText=RF%20antenna%202.4%20GHz%20antenna%20compatible%20with%20PCB%20layout
+DONGLE,Inductor,1.0,"3.9 nH, 0603",$0.03–0.30,https://www.alibaba.com/trade/search?SearchText=Inductor%203.9%20nH%2C%200603
+DONGLE,Capacitors,9.0,"0603: 0.8 pF ×1, 1 µF ×1, 4.7 µF ×3, 10 µF ×2, 12 pF ×2",$0.30–2.00 total,https://www.alibaba.com/trade/search?SearchText=Capacitors%200603%3A%200.8%20pF%20%C3%971%2C%201%20%C2%B5F%20%C3%971%2C%204.7%20%C2%B5F%20%C3%973%2C%2010%20%C2%B5F%20%C3%972%2C%2012%20pF%20%C3%972
+DONGLE,Resistor,1.0,"1 kΩ, 0603",$0.01–0.10,https://www.alibaba.com/trade/search?SearchText=Resistor%201%20k%CE%A9%2C%200603
+DONGLE,Indicator LED,1.0,0603 LED; colour to preference,$0.02–0.15,https://www.alibaba.com/trade/search?SearchText=Indicator%20LED%200603%20LED%3B%20colour%20to%20preference
+DONGLE,Tactile switch,1.0,CK KMR2-compatible SMD push switch,$0.10–0.60,https://www.alibaba.com/trade/search?SearchText=Tactile%20switch%20CK%20KMR2-compatible%20SMD%20push%20switch
+DONGLE,Test points,4.0,1.0 mm PCB test pads,$0–0.20,https://www.alibaba.com/trade/search?SearchText=Test%20points%201.0%20mm%20PCB%20test%20pads
+DONGLE,Dongle enclosure,1.0,Custom case matching dongle.step,$10–20,https://www.alibaba.com/trade/search?SearchText=Dongle%20enclosure%20Custom%20case%20matching%20dongle.step
+DONGLE,PCB fabrication,1.0,Custom dongle PCB from KiCad Gerbers,$10–20,https://www.alibaba.com/trade/search?SearchText=PCB%20fabrication%20Custom%20dongle%20PCB%20from%20KiCad%20Gerbers
+DONGLE,Assembly supplies,1.0,Solder paste/stencil or soldering supplies,$3–12,https://www.alibaba.com/trade/search?SearchText=Assembly%20supplies%20Solder%20paste/stencil%20or%20soldering%20supplies
+DONGLE,ESTIMATED DONGLE TOTAL,,Total of dongle rows above,$28.56–$71.55,
+DONGLE,GRAND TOTAL: KEYBOARD + DONGLE,,Combined estimated total,$104.36–$327.25,
